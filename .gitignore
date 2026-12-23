@@ -1,0 +1,15 @@
+# Ключі та паролі
+api_key.txt
+.env
+.env.*
+
+# Логи та знімки екрана, які створює програма
+quiz_overlay.log
+quiz_overlay_last.jpg
+quiz_overlay_shot.jpg
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
